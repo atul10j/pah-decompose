@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these details."
+type: software
+title: "pah-decompose: Decomposition of 5-28 micron galaxy spectra"
+version: 0.1.0
+authors:
+  - given-names: Atul Kumar
+    family-names: Singh
+    affiliation: Deen Dayal Upadhayaya Gorakhpur University
+    orcid: https://orcid.org/0000-0003-2196-5752
+abstract: "Decomposes 5-28 micron galaxy spectra into dust continuum, PAH features and extinction, and gives PAH band ratios with and without a correction for the extinction."
+keywords:
+  - astronomy
+  - JWST
+  - PAH
+  - dust
+  - extinction
+  - infrared spectroscopy
+license: MIT
+repository-code: https://github.com/atul10j/pah-decompose
+url: https://pypi.org/project/pah-decompose/
