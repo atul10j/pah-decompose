@@ -10,27 +10,27 @@ The model is
 All amplitudes come from non-negative least squares. The optical depth at 9.7 µm and the exact shapes of the features
 between 5.9 and 13 µm are fitted around that. Emission lines are masked.
 
-![Fit of a synthetic spectrum](example.png)
+![Fit of a synthetic spectrum](https://raw.githubusercontent.com/atul10j/pah-decompose/main/example.png)
 
 ## Install
 
 Python 3.9 or later:
 
 ```
-pip install -r requirements.txt
+pip install pah-decompose
 ```
 
 ## Use
 
 ```
-python pah_decompose.py spectrum.dat --z 0.005 --geometry screen --mc 12 --out results
+pah-decompose spectrum.dat --z 0.005 --geometry screen --mc 12 --out results
 ```
 
 The input has three columns: observed wavelength (µm), flux density (Jy) and error (Jy). The results are a table with the optical
 depth, the band fluxes and the ratios 6.2/7.7, 11.3/7.7, 6.2/11.3 and 11.0/11.3, a file with the model components, and a figure.
 `--geometry mixed` mixes the dust with the emitting gas instead of placing it in front.
 
-`python example.py` recovers known ratios from a synthetic spectrum.
+In a copy of this repository, `python example.py` recovers known ratios from a synthetic spectrum.
 
 ## Notes
 
@@ -45,10 +45,16 @@ depth, the band fluxes and the ratios 6.2/7.7, 11.3/7.7, 6.2/11.3 and 11.0/11.3,
 ## Tests
 
 ```
-pip install pytest
+git clone https://github.com/atul10j/pah-decompose.git
+cd pah-decompose
+pip install -e ".[test]"
 pytest
 ```
 
 ## Author
 
 Atul Kumar Singh
+
+## License
+
+MIT, see `LICENSE`.
